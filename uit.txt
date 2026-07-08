@@ -1,0 +1,26 @@
+Design Patterns:
+
+Builder pattern
+Bouw een complex object stap voor stap en geef pas terug als het klaar is
+
+Composite pattern
+Behandel enkelvoudige objecten en groepen op dezelfde manier via een gemeenschappelijke interface
+
+Een gsm kan States bevatten die zelf weer States bevatten “compound states” zonder composite zou je overal in de code moeten checken voor compound States, dat schaalt niet. 
+
+
+Visitor patern
+In een boomstructuur van objecten zoals: state, transition etc. En je wil operaties uitvoeren op deze opjects. Maar je wil die objecten niet in het model steppen.
+
+Zonder visiteer zou je een Render methode moeten toevoegen in allerlei States. Visiteer zegt: zet de operatie buiten het model, in een aparte klasse
+
+
+Modulaire decompositie: 
+Opsplitsen van verantwoordelijkheden
+
+Modulaire compositie:
+FsmController plugt modules via interaces in elkar
+
+
+Continuiteit: 
+Aanpassingen worden aangevangen op 1 klasse of file niet over meerdere

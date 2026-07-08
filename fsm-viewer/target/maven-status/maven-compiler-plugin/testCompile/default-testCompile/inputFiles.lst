@@ -1,0 +1,8 @@
+/Users/karel/Desktop/DesignPatterns/fsm-viewer/src/test/java/nl/dp1/fsm/io/FsmBuilderTest.java
+/Users/karel/Desktop/DesignPatterns/fsm-viewer/src/test/java/nl/dp1/fsm/io/FsmParserTest.java
+/Users/karel/Desktop/DesignPatterns/fsm-viewer/src/test/java/nl/dp1/fsm/io/StateFactoryTest.java
+/Users/karel/Desktop/DesignPatterns/fsm-viewer/src/test/java/nl/dp1/fsm/model/AbstractFsmVisitorTest.java
+/Users/karel/Desktop/DesignPatterns/fsm-viewer/src/test/java/nl/dp1/fsm/model/StateMachineTest.java
+/Users/karel/Desktop/DesignPatterns/fsm-viewer/src/test/java/nl/dp1/fsm/model/VisitorDispatchTest.java
+/Users/karel/Desktop/DesignPatterns/fsm-viewer/src/test/java/nl/dp1/fsm/presentation/ConsoleTextRendererTest.java
+/Users/karel/Desktop/DesignPatterns/fsm-viewer/src/test/java/nl/dp1/fsm/validation/ValidatorTest.java

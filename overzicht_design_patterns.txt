@@ -1,0 +1,25 @@
+Overzicht van gerealiseerde design patterns en extra's
+
+Builder (FsmBuilder + FsmParser)
+FsmParser leest het bestand en stuurt stap voor stap opdrachten naar FsmBuilder. FsmBuilder bouwt het StateMachine-object op en geeft het terug via build().
+
+Factory Method (IStateFactory + StateFactory)
+StateFactory implementeert IStateFactory en maakt het juiste State-object op basis van het type. FsmBuilder gebruikt de interface, niet de concrete klasse direct.
+
+Composite (State, CompoundState, SimpleState, InitialState, FinalState)
+CompoundState bevat een lijst van child-states. De abstracte klasse State bevat alle gedeelde logica zodat de subklassen zo klein mogelijk blijven.
+
+Visitor (IFsmVisitor + ConsoleTextRenderer)
+Elk element heeft een accept(visitor)-methode. ConsoleTextRenderer bepaalt per type hoe het getoond wordt, zonder dat het model iets hoeft te weten van de weergave.
+
+Strategy (IValidator + drie validators)
+Elke validator is een aparte klasse. FsmValidator combineert ze en roept ze één voor één aan. Een nieuwe validatieregel toevoegen betekent alleen een nieuwe klasse schrijven.
+
+Architectuur
+De lagen model, io, validation, presentation en application zijn strikt gescheiden. De controller werkt alleen met IFsmRenderer zodat de presentatielaag vervangbaar is.
+
+Consolemenu
+Na het laden van een bestand kiest de gebruiker: volledig diagram tonen, een specifieke state selecteren, of een nieuw bestand laden.
+
+Testen
+46 unit tests over vier klassen: FsmParserTest, ConsoleTextRendererTest, ValidatorTest en StateMachineTest.

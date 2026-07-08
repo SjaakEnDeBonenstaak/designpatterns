@@ -1,0 +1,12 @@
+nl/dp1/fsm/model/AbstractFsmVisitorTest$RecordingVisitor.class
+nl/dp1/fsm/io/StateFactoryTest.class
+nl/dp1/fsm/io/FsmParserTest.class
+nl/dp1/fsm/io/FsmBuilderTest.class
+nl/dp1/fsm/model/AbstractFsmVisitorTest$2.class
+nl/dp1/fsm/presentation/ConsoleTextRendererTest.class
+nl/dp1/fsm/model/StateMachineTest.class
+nl/dp1/fsm/model/AbstractFsmVisitorTest.class
+nl/dp1/fsm/model/AbstractFsmVisitorTest$1.class
+nl/dp1/fsm/model/VisitorDispatchTest$TrackingVisitor.class
+nl/dp1/fsm/model/VisitorDispatchTest.class
+nl/dp1/fsm/validation/ValidatorTest.class
